@@ -1,6 +1,6 @@
 import pandas as pd
 import streamlit as st
-import matplotlit as plt
+import matplotlit.pyp as plt
 import seaborn as sns
 
 st.title("TechMart Sales Dashboard Renad")          # add your name here
