@@ -3,7 +3,7 @@ import streamlit as st
 import matplotlit as plt
 import seaborn as sns
 
-st.title("TechMart Sales Dashboard")          # add your name here
+st.title("TechMart Sales Dashboard Renad")          # add your name here
 
 df = pd.read_csv("orders.csv")
 df["revenue"] = df["quantity"] * df["unit_price"]
