@@ -1,6 +1,7 @@
 import pandas as pd
 import streamlit as st
-import plotly.express as px
+import matplotlit as plt
+import seaborn as sns
 
 st.title("TechMart Sales Dashboard")          # add your name here
 
