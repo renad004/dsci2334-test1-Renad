@@ -17,5 +17,5 @@ c2.metric("Revenue (SAR)", f"{view['revenue'].sum():,.0f}")
 
 st.subheader("Revenue by product")
 top = view.groupby("product", as_index=False)["revenue"].sum().sort_values("revenue")
-fig = bar(top, x="revenue", y="product", orientation="h", labels={"revenue": "Revenue (SAR)", "product": ""})
+fig =px.bar(top, x="revenue", y="product", orientation="h", labels={"revenue": "Revenue (SAR)", "product": ""})
 st.plotly_chart(fig)
